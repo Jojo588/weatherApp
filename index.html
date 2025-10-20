@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Time Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header-container">
+    <div class="toggle-container">
+  <label class="toggle-switch">
+    <input type="checkbox" id="themeToggle" />
+    <span class="slider"></span>
+  </label>
+  <p id="toggleStatus">Light Mode</p>
+</div>
+
+
+    <form class="search-form">
+      <i data-lucide="search" class="search-icon"></i>
+      <input
+        type="text"
+        id="search"
+        class="search-input"
+      />
+    </form>
+
+    <div class="location-btn">
+      <i data-lucide="crosshair" class="crosshair"></i>
+      <h3 class="location-text">Current <span>Location</span></h3>
+    </div>
+  </div>
+
+
+
+<!-- current city -->
+<div class="main-content">
+
+        <div class="weather-main">
+        <!-- If data is available -->
+        <h1 class="city-name">New York</h1>
+
+        <div class="weather-center">
+            <h3 class="weather-condition">
+            <i data-lucide="sun" class="weather-main-icon"></i>
+            <p class="weather-description">clear sky</p>
+            </h3>
+
+            <h1 class="weather-temp-display">
+            <span class="weather-temp-value">27</span>
+            <span class="weather-temp-unit">°C</span>
+            </h1>
+
+            <div class="weather-details">
+            <div class="weather-detail">
+                <h3 class="weather-detail-label">pressure</h3>
+                <h2 class="weather-detail-value">1012mb</h2>
+            </div>
+            <div class="weather-detail">
+                <h3 class="weather-detail-label">humidity</h3>
+                <h2 class="weather-detail-value">80.4%</h2>
+            </div>
+            <div class="weather-detail">
+                <h3 class="weather-detail-label">visibilty</h3>
+                <h2 class="weather-detail-value">10km</h2>
+            </div>
+            </div>
+        </div>
+
+        </div>
+
+
+     <!-- Temperature Section -->
+      <div class="right-side">
+<div class="weather-container">
+  <h1 class="weather-title">temperature readings</h1>
+
+  <div class="weather-days">
+    <div class="check-internet">
+      <h1>
+        No Connection, Check Internet
+      </h1>
+    </div>
+  </div>
+</div>
+
+
+<div class="right-bottom" >
+<!-- Other Cities Section -->
+<div class="other-cities">
+  <!-- Header + Button -->
+  <div class="other-cities-header">
+    <h1 class="other-cities-title">Other Cities</h1>
+    <button class="toggle-cities-btn">
+      Show New Cities
+    </button>
+  </div>
+
+  <!-- Cities Grid -->
+   <div class="other-cities-container">
+  <div class="cities-grid">
+  <!--
+    //////////
+    /////////
+     cities grid contents
+    ////////
+    ////////
+   -->
+  </div>
+  </div>
+</div>
+
+<!-- subscribe -->
+
+    <div class="subscribe-container">
+    <div
+        class="subscribe-banner"
+        style="background-image: url('image/20250313_155232.jpg');"
+    >
+        <h1 class="subscribe-title">Subscribe</h1>
+    </div>
+
+    <div class="subscribe-content">
+        <p class="subscribe-text">
+        stay ahead of the weather <br />
+        Subscribe to our newsletter
+        </p>
+        <input
+        type="text"
+        placeholder="Enter name"
+        class="subscribe-input"
+        />
+    </div>
+    </div>
+</div>
+</div>
+     </div>
+
+  <script src="script.js"></script>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
